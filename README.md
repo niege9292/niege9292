@@ -4,28 +4,22 @@
 
 ## 中文
 
-我是 Niege（八步赶蝉），独立开发者、AI 产品创作者。我关注 AI 应用、效率工具与内容创作工具，希望把日常工作中反复出现的麻烦，做成用过之后还愿意再打开的工具。
+我是 Niege，独立开发者、AI 产品创作者。官网收录我的产品、知识档案和合作方向。
 
-| 产品方向 | 关注的问题 |
-| --- | --- |
-| AI 应用 | 把 AI 放进具体任务，减少从想法到初稿的步骤 |
-| 效率工具 | 减少整理、复制与转换中的重复劳动 |
-| 内容创作工具 | 让素材整理、写作与发布之间的衔接更顺畅 |
+- **网站产品** · 墨构 · 网文作者工具箱、时光入戏、随手片场 · 微信贴图创作台。三款网站产品正在早期迭代。[产品目录](https://niege9292.github.io/products/)
+- **微信小程序** · AI头像评分、宝宝故事自动生成、链接转卡片助手、照片压缩改大小助手，以及微信小游戏竹知了挑战。[小程序与扫码入口](https://niege9292.github.io/products/#mini)
+- **创作与文章** · [微信表情包](https://niege9292.github.io/works/) · [公众号文章档案](https://niege9292.github.io/articles/) · [实验室](https://niege9292.github.io/lab/)
+- **合作** · 宣传与活动视觉、小程序和网站定制、AI 应用与工作流。[合作入口](https://niege9292.github.io/collaboration/)
 
-- **已可使用** · [文本整理器](https://niege9292.github.io/tools/)在浏览器里整理空行、行首尾空格与换行。
-- **公众号** · 在微信内搜索「八步赶蝉」。
-- **合作与反馈** · [通过官网联系](https://niege9292.github.io/#contact)。
+微信公众号 · 在微信内搜索「八步赶蝉」。
 
 ## English
 
-I'm Niege, an independent developer and AI product creator. I focus on AI applications, productivity tools, and tools for content creators. I want to turn recurring friction in everyday work into utilities people can come back to.
+I’m Niege, an independent developer and AI product creator. My website is a home for the products I build, a writing archive, and a place to discuss collaborations.
 
-| Product area | What I explore |
-| --- | --- |
-| AI applications | Bringing AI into specific tasks, from an idea to a usable draft |
-| Productivity tools | Cutting down repetitive formatting, copying, and conversion |
-| Creator tools | Making it easier to move from raw material to writing and publishing |
+- **Web products** · Inkloom, Time Into Story, and Suishou Studio are in early iteration. [Product catalog](https://niege9292.github.io/en/products/)
+- **WeChat Mini Programs** · AI Avatar Score, Baby Story Generator, Link to Card, Photo Compressor & Resizer, and the Bamboo Cicada Challenge mini game. [Mini Programs and scan codes](https://niege9292.github.io/en/products/#mini)
+- **Creative work and writing** · [WeChat stickers](https://niege9292.github.io/en/works/) · [Original articles](https://niege9292.github.io/en/articles/) · [Lab](https://niege9292.github.io/en/lab/)
+- **Collaboration** · Promotional and event design, custom apps and sites, and AI workflows. [Work together](https://niege9292.github.io/en/collaboration/)
 
-- **Available now** · The [Text Cleaner](https://niege9292.github.io/en/tools/) tidies whitespace and line breaks in your browser.
-- **WeChat** · Search for 八步赶蝉 in WeChat.
-- **Collaboration and feedback** · [Get in touch through the site](https://niege9292.github.io/en/#contact).
+WeChat Official Account · Search for 八步赶蝉 in WeChat.
