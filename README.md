@@ -10,7 +10,7 @@
 
 | 工具 / Tool | 可以做什么 / What it does | 在线使用 / Try it |
 | --- | --- | --- |
-| 视频下载器 / Video Downloader | 下载 B 站公开视频。App 只有播放入口时，可用桌面助手发现媒体。 / Download public Bilibili videos or discover phone media with the desktop assistant. | [打开](https://niege9292.github.io/tools/video-file-saver/) |
+| 视频下载器 / Video Downloader | 粘贴网页或分享链接，一键保存可读取的视频。App 没有链接时，可用桌面助手查找视频。 / Paste a page URL or share link to download accessible video, or use the desktop assistant when there's no link. | [打开](https://niege9292.github.io/tools/video-file-saver/) |
 | 本地图片压缩 / Image Compressor | 直接填目标 KB，查看压缩前后效果。 / Set a target size in KB and compare results. | [中文](https://niege9292.github.io/tools/image-compressor/) · [EN](https://niege9292.github.io/en/tools/image-compressor/) |
 | 链接转二维码 / URL to QR | 生成带 Logo 的二维码，导出 PNG、SVG、JPG 或 PDF。 / Add a logo and export in four formats. | [中文](https://niege9292.github.io/tools/url-to-qr/) · [EN](https://niege9292.github.io/en/tools/url-to-qr/) |
 | 在线印章生成器 / Seal Maker | 换上自己的题字，导出透明 PNG 或 SVG。 / Design a stamp and export PNG or SVG. | [中文](https://niege9292.github.io/tools/seal-generator/) · [EN](https://niege9292.github.io/en/tools/seal-generator/) |
