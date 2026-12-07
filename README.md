@@ -1,8 +1,10 @@
 # 八步赶蝉 · Niege
 
-[个人网站](https://niege9292.github.io/) · [English website](https://niege9292.github.io/en/) · [面试与合作](https://niege9292.github.io/collaboration/)
+[个人网站](https://niege9292.github.io/) · [English website](https://niege9292.github.io/en/) · [联系与合作](https://niege9292.github.io/collaboration/)
 
-你好，我是 Niege。我做 AI 应用、在线工具和微信小程序，也在公众号「八步赶蝉」写文章。先后在字节跳动、轻芒、BOSS 直聘工作，也以外包身份在中信银行做过项目。
+你好，我是 Niege。遇到一件事要做第四遍，我通常已经在琢磨能不能做个工具了。下面是两个可以直接试的。
+
+我在字节跳动、轻芒和 BOSS 直聘工作过，也参与过中信银行的项目。平时做 AI 应用、在线工具和微信小程序，也在公众号「八步赶蝉」写文章。
 
 ## 开源工具 · Open-source tools
 
@@ -23,6 +25,6 @@ Both tools are MIT-licensed and can be self-hosted. Image and QR data stays in y
 
 ## English
 
-I’m Niege. I build AI apps, online tools, and WeChat Mini Programs. I’ve worked at ByteDance, Qingmang, BOSS Zhipin, and on projects at China CITIC Bank as a contractor.
+I’m Niege. By the fourth time I do the same thing, I’m usually thinking about building a tool for it. I’ve worked at ByteDance, Qingmang, and BOSS Zhipin, and contributed to projects for China CITIC Bank.
 
-See [my products](https://niege9292.github.io/en/products/) or [get in touch about a role or project](https://niege9292.github.io/en/collaboration/).
+See [my products](https://niege9292.github.io/en/products/) or [say hello](https://niege9292.github.io/en/collaboration/).
