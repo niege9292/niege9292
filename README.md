@@ -32,9 +32,15 @@
 - [niege9292.github.io](https://github.com/niege9292/niege9292.github.io) 提供双语官网、产品目录与站内工具源码。
 - [niege9292](https://github.com/niege9292/niege9292) 用于维护此 GitHub 主页。
 
-## 创作与写作 · Creative work
+## 创作工具 · Creative Tools
 
-[墨构](https://niege9292.github.io/products/inkloom/) · [随手片场](https://niege9292.github.io/products/suishou-studio/) · [时光入戏](https://niege9292.github.io/products/time-into-story/) · [微信小程序](https://niege9292.github.io/products/#mini) · [文章](https://niege9292.github.io/articles/) · [设计与表情包](https://niege9292.github.io/works/)
+[全部创作工具](https://niege9292.github.io/products/#web-products) · [All creative tools](https://niege9292.github.io/en/products/#web-products)
+
+[墨构](https://niege9292.github.io/products/inkloom/) · [随手片场](https://niege9292.github.io/products/suishou-studio/) · [时光入戏](https://niege9292.github.io/products/time-into-story/) · [微信小程序](https://niege9292.github.io/products/#mini) · [设计与表情包](https://niege9292.github.io/works/)
+
+## 部分文章 · A few articles
+
+[中文首页文章](https://niege9292.github.io/#notes) · [查看全部文章](https://niege9292.github.io/articles/) · [Articles on the English homepage](https://niege9292.github.io/en/#notes) · [Browse all articles](https://niege9292.github.io/en/articles/)
 
 ## English
 
