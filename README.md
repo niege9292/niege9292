@@ -2,19 +2,29 @@
 
 [个人网站](https://niege9292.github.io/) · [English website](https://niege9292.github.io/en/) · [联系与合作](https://niege9292.github.io/collaboration/)
 
-我是 Niege，也叫八步赶蝉。表单让你把照片压到 200 KB，压缩软件却让你猜画质该选多少。我做了个可以直接填 200 KB 的工具。平时做 AI 应用、在线工具和微信小程序，也在公众号「八步赶蝉」写文章。
+野生开发，Vibe coding 重度患者，这里收纳部分业余搞的可展示的网站工具、微信小程序/小游戏等产品，以及少量历史文章。
 
-我在字节跳动、轻芒和 BOSS 直聘工作过，也参与过中信银行的项目。做产品时，我习惯先找到人在哪一步卡住，做个能试的版本，再拿真实例子跑一遍。
+微信名 niege，公众号「八步赶蝉」，字面意思是八步之内追上飞行的蝉，形容轻功了得、没有瘫痪。
 
-## 在线工具 · Web tools
+这人在字节跳动、轻芒、BOSS直聘干了5年，来深圳后为中信银行干了6年，作为一个一砖头掉下能砸到8个的野生开发之一，niege 沉迷 Codex、Claude 无法自拔，常为额度没用完睡不着觉。
+
+他关注AI产品与工作流，关注美股、比特币、出海业务。
+
+为避免记忆混乱、找东西丢三落四，这人将部分可展示的业余整的网站、小程序等产品们收纳于此，也有些历史文章，不定时更新。如果能对100人有用，那就可点杯生椰拿铁。
+
+有付费业务欢迎找我，无也欢迎多多指教。
+
+[试试产品与工具](https://niege9292.github.io/products/) · [关于我](https://niege9292.github.io/about/)
+
+## 在线工具/网站 · Tools and websites
 
 | 工具 / Tool | 可以做什么 / What it does | 在线使用 / Try it |
 | --- | --- | --- |
-| 视频下载器 / Video Downloader | 粘贴网页或分享链接，一键保存可读取的视频。App 没有链接时，可用桌面助手查找视频。 / Paste a page URL or share link to download accessible video, or use the desktop assistant when there's no link. | [打开](https://niege9292.github.io/tools/video-file-saver/) |
+| 视频下载器 / Video Downloader | 粘贴网址下载可读取的视频。提供 B 站和手机 App 无链接的开源桌面方案。 / Download accessible videos from a URL, with open-source desktop options for Bilibili and phone apps without share links. | [打开](https://niege9292.github.io/tools/video-file-saver/) |
 | 本地图片压缩 / Image Compressor | 直接填目标 KB，查看压缩前后效果。 / Set a target size in KB and compare results. | [中文](https://niege9292.github.io/tools/image-compressor/) · [EN](https://niege9292.github.io/en/tools/image-compressor/) |
 | 链接转二维码 / URL to QR | 生成带 Logo 的二维码，导出 PNG、SVG、JPG 或 PDF。 / Add a logo and export in four formats. | [中文](https://niege9292.github.io/tools/url-to-qr/) · [EN](https://niege9292.github.io/en/tools/url-to-qr/) |
 | 在线印章生成器 / Seal Maker | 换上自己的题字，导出透明 PNG 或 SVG。 / Design a stamp and export PNG or SVG. | [中文](https://niege9292.github.io/tools/seal-generator/) · [EN](https://niege9292.github.io/en/tools/seal-generator/) |
-| 额度回来了 / AI Quota Watch | 看 AI 工具的公开额度动态，也可导入日志查看个人用量。 / Follow public quota updates and import usage logs. | [中文](https://niege9292.github.io/tools/quota-returned/) · [EN](https://niege9292.github.io/en/tools/quota-returned/) |
+| 额度回来了 / AI Quota Watch | 直接看公告摘要、重置背景和历史，也可导入日志查看个人用量。 / Read quota notices, context and history, or import usage logs. | [中文](https://niege9292.github.io/tools/quota-returned/) · [EN](https://niege9292.github.io/en/tools/quota-returned/) |
 
 ## 公开仓库 · Public repositories
 
@@ -28,6 +38,6 @@
 
 ## English
 
-I’m Niege. I build AI apps, web tools, and WeChat Mini Programs. I’ve worked at ByteDance, Qingmang, and BOSS Zhipin, and contributed to projects for China CITIC Bank. I’m interested in the small steps that make easy tasks take too long.
+A developer out in the wild with a serious vibe coding habit. Here are some of the web tools, WeChat Mini Programs, and games I make on the side, plus a few old articles. He follows AI products and workflows, US stocks, Bitcoin, and businesses expanding overseas.
 
 [Browse my products](https://niege9292.github.io/en/products/) · [Read more about me](https://niege9292.github.io/en/about/) · [Get in touch](https://niege9292.github.io/en/collaboration/)
