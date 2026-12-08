@@ -2,9 +2,7 @@
 
 [个人网站](https://niege9292.github.io/) · [English website](https://niege9292.github.io/en/) · [联系与合作](https://niege9292.github.io/collaboration/)
 
-野生开发，Vibe coding 重度患者，这里收纳部分业余搞的可展示的网站工具、微信小程序/小游戏等产品，以及少量历史文章。
-
-微信名 niege，公众号「八步赶蝉」，字面意思是八步之内追上飞行的蝉，形容轻功了得、没有瘫痪。
+野生开发，Vibe coding 重度患者，公众号「八步赶蝉」，字面意指八步之内追上飞行的蝉，形容轻功了得、没有瘫痪。
 
 这人在字节跳动、轻芒、BOSS 直聘干了 5 年，来深圳后为中信银行干了 6 年，作为一个一砖头掉下能砸到 8 个的野生开发之一，niege 沉迷 Codex、Claude 无法自拔，常为额度没用完睡不着觉。
 
